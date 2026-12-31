@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HomeLedger Privacy Policy</title><style>body{font-family:Arial,sans-serif;max-width:800px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}h1{color:#2563eb}</style></head>
+<body><h1>HomeLedger Privacy Policy</h1><p>Last updated: December 30, 2026</p>
+<p>HomeLedger is developed by Cakk TechSoft Inc. ("we", "us"). This policy explains how the HomeLedger app handles your information.</p>
+<h2>Information we collect</h2>
+<p>HomeLedger stores your receipt and expense data (store name, date, category, tax, total, and item names/prices) in a local database on your device. We do not operate servers that store your receipt data, and we do not sell your personal information.</p>
+<h2>Receipt scanning</h2>
+<p>When you scan a receipt, the receipt image is sent to our receipt-parsing service, which uses Google Gemini AI to extract receipt details. The image is used only to parse the receipt and is not stored on our service after processing.</p>
+<h2>Google Drive (optional)</h2>
+<p>If you sign in with Google, compressed receipt images are saved to a "HomeLedger" folder in your own Google Drive, using the drive.file scope, which limits access to files created by this app. You can skip Google sign-in and keep images only on your device. You can delete files from your Google Drive at any time.</p>
+<h2>Data sharing</h2>
+<p>We do not share your personal data with third parties, except Google services described above (Gemini parsing and your Google Drive) as needed to provide app features.</p>
+<h2>Data deletion</h2>
+<p>Uninstalling the app deletes local data. Receipt images in your Google Drive remain under your control and can be deleted by you at any time.</p>
+<h2>Children</h2><p>HomeLedger is not directed to children under 13.</p>
+<h2>Contact</h2><p>Questions: <a href="mailto:cakk.techsoft@gmail.com">cakk.techsoft@gmail.com</a></p>
+</body></html>
